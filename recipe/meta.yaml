@@ -3,7 +3,7 @@
 
 package:
   name: r-sos
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 18e4c077fdd92de60ec9b239b62b6cc93c3106ec039c81ae4feb3ac3a66e9b0b
 
 build:
-  number: 2
+  number: 3
   noarch: generic
   rpaths:
     - lib/R/lib/
